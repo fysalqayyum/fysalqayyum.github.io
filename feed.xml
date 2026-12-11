@@ -6,7 +6,14 @@
     <atom:link href="https://faisalqayyum.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Practical guides for researchers: finishing a PhD, getting papers published, academic careers in Germany and the Gulf, and crystal plasticity and materials simulation.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 11 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Your Master's Thesis Defense in Germany: The 20-Minute Talk and the 40 Minutes of Questions</title>
+      <link>https://faisalqayyum.com/blog/posts/2026-12-master-thesis-defense-presentation-germany.html</link>
+      <guid isPermaLink="true">https://faisalqayyum.com/blog/posts/2026-12-master-thesis-defense-presentation-germany.html</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <description>A Freiberg thesis supervisor on the Master's thesis defense in Germany: how to split the 20-minute talk, build slides and answer 40 minutes of why questions.</description>
+    </item>
     <item>
       <title>Germany or Saudi Arabia? Every Country Comes as a Full Box</title>
       <link>https://faisalqayyum.com/blog/posts/2026-11-germany-or-saudi-arabia-full-box-decision.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://faisalqayyum.com/blog/posts/2026-05-landing-academic-job-saudi-arabia.html</guid>
       <pubDate>Thu, 14 May 2026 00:00:00 +0000</pubDate>
       <description>How I spent 2–3 years strategically aligning with the Saudi academic market before landing a faculty position — ground intelligence, profile building, LinkedIn networking, and how to get noticed before a post opens.</description>
-    </item>
-    <item>
-      <title>Your First Two Weeks in Saudi Arabia as a Faculty Member — A Step-by-Step On-Ground Guide for University of Tabuk</title>
-      <link>https://faisalqayyum.com/blog/posts/2026-05-first-steps-faculty-university-tabuk-saudi-arabia.html</link>
-      <guid isPermaLink="true">https://faisalqayyum.com/blog/posts/2026-05-first-steps-faculty-university-tabuk-saudi-arabia.html</guid>
-      <pubDate>Tue, 12 May 2026 00:00:00 +0000</pubDate>
-      <description>A first-hand on-ground guide for new faculty at University of Tabuk: SIM card, Iqama medical, HR contract, Absher, bank account, driving licence, and family Iqama.</description>
     </item>
   </channel>
 </rss>
