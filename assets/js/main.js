@@ -312,7 +312,6 @@
     // Clarity events carry no label, so placement gets its own event name.
     if (trigger.closest('.help-box--inline')) trackSiteEvent('mid_post_help', key || 'general');
     else if (trigger.closest('.sticky-cta')) trackSiteEvent('sticky_help', key || 'general');
-    else if (trigger.closest('.help-tile')) trackSiteEvent('tile_click', key || 'general');
     if (helpForm) {
       openHelpForm(key);
     } else {
